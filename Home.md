@@ -9,6 +9,7 @@ shell 만들기
     cd : cd, cd .. , cd 경로
     ls
     exit
+    mkdir
     
 
 
